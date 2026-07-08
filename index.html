@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2S 鋰電池電壓與電量速查</title>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.6}
+    .wrap{max-width:980px;margin:auto;padding:28px 18px 50px}
+    .hero{background:linear-gradient(135deg,#172033,#3254a8);color:white;border-radius:24px;padding:34px 28px;box-shadow:0 12px 30px rgba(20,35,80,.18)}
+    h1{margin:0;font-size:clamp(30px,5vw,54px);line-height:1.12}
+    .subtitle{font-size:clamp(17px,2.4vw,24px);opacity:.95;margin-top:12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:22px 0}
+    .card{background:white;border-radius:20px;padding:22px;box-shadow:0 8px 22px rgba(20,35,80,.08);border:1px solid #e7ebf5}
+    .card h2{margin:0 0 10px;font-size:24px;color:#243b7a}
+    .big{font-size:38px;font-weight:800;color:#1c45a5;margin:6px 0}
+    .note{background:#fff7df;border-left:6px solid #ffb000;padding:15px 18px;border-radius:14px;margin:16px 0}
+    table{width:100%;border-collapse:collapse;background:white;border-radius:18px;overflow:hidden;box-shadow:0 8px 22px rgba(20,35,80,.08)}
+    th{background:#243b7a;color:white;font-size:18px;padding:14px}
+    td{padding:13px 14px;border-bottom:1px solid #edf0f7;text-align:center;font-size:17px}
+    tr:last-child td{border-bottom:0}
+    .safe{color:#14823b;font-weight:700}.warn{color:#c47a00;font-weight:700}.danger{color:#c62828;font-weight:700}
+    .section{margin-top:28px}.section h2{font-size:30px;margin:0 0 14px;color:#172033}
+    ul{padding-left:22px}.footer{margin-top:28px;color:#5e687c;font-size:14px;text-align:center}
+    @media print{body{background:white}.card,.hero,table{box-shadow:none}.wrap{max-width:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>2S 鋰電池電壓與電量速查</h1>
+      <div class="subtitle">足球無人機／無人機課程用｜以「靜置電壓」判斷最準</div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>2S 是什麼？</h2>
+        <p>2S 代表 <b>2 顆電芯串聯</b>。每顆充飽約 4.20V，所以 2S 充飽約 8.40V。</p>
+      </div>
+      <div class="card">
+        <h2>50% 電量</h2>
+        <div class="big">約 7.70V</div>
+        <p>也就是每顆電芯約 <b>3.85V</b>，適合長時間保存。</p>
+      </div>
+      <div class="card">
+        <h2>7.4V 剩多少？</h2>
+        <div class="big">約 5～10%</div>
+        <p>若是靜置量測，已接近沒電，建議停止飛行並充電。</p>
+      </div>
+    </section>
+
+    <div class="note">
+      <b>重要提醒：</b>飛行中量到的電壓會因馬達耗電而暫時下降，稱為「壓降」。建議降落後靜置 2～5 分鐘，再量測電壓判斷電量。
+    </div>
+
+    <section class="section">
+      <h2>2S 電池電壓對照表</h2>
+      <table>
+        <thead>
+          <tr><th>剩餘電量</th><th>每顆電芯</th><th>2S 總電壓</th><th>建議</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>100%</td><td>4.20V</td><td>8.40V</td><td class="safe">充飽可使用</td></tr>
+          <tr><td>約 90%</td><td>4.10V</td><td>8.20V</td><td class="safe">電量充足</td></tr>
+          <tr><td>約 70%</td><td>4.00V</td><td>8.00V</td><td class="safe">可正常飛行</td></tr>
+          <tr><td>約 50%</td><td>3.85V</td><td>7.70V</td><td class="safe">最佳保存電壓</td></tr>
+          <tr><td>約 25%</td><td>3.80V</td><td>7.60V</td><td class="warn">準備充電</td></tr>
+          <tr><td>約 10%</td><td>3.70V</td><td>7.40V</td><td class="danger">建議停止飛行</td></tr>
+          <tr><td>接近 0%</td><td>3.50V</td><td>7.00V</td><td class="danger">避免過度放電</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section grid">
+      <div class="card">
+        <h2>使用建議</h2>
+        <ul>
+          <li>充飽後盡量當天使用。</li>
+          <li>長時間不用，建議放在 7.70V 左右保存。</li>
+          <li>不要把電池放在高溫車內或陽光直曬處。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>安全警戒</h2>
+        <ul>
+          <li>膨脹、破皮、異味，請停止使用。</li>
+          <li>低於 7.0V 不建議繼續放電。</li>
+          <li>充電時請有人看顧，避免無人充電。</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="footer">適用於 2S LiPo 鋰聚合物電池教學速查；實際電量會受電池品牌、老化程度與負載影響。</div>
+  </main>
+</body>
+</html>
